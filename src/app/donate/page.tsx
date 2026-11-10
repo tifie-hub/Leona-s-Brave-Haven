@@ -7,26 +7,8 @@ import { donationCategories, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Give a rescued dog a second chance",
   description:
-    "Support Leona’s Brave Haven by choosing PayPal or HopeFund. Donations help provide food, shelter, emergency medical care, and rescue transport.",
+    "Support Leona’s Brave Haven by donating through HopeFund. Donations help provide food, shelter, emergency medical care, and rescue transport.",
 };
-
-const options = [
-  {
-    id: "paypal",
-    title: "Donate with PayPal",
-    summary:
-      "Complete your donation on PayPal. You can give with a PayPal account or a card.",
-    href: site.paypalUrl,
-    label: "Donate with PayPal",
-  },
-  {
-    id: "hopefund",
-    title: "Donate with HopeFund",
-    summary: "Complete your donation on HopeFund.",
-    href: site.hopefundUrl,
-    label: "Donate with HopeFund",
-  },
-] as const;
 
 export default function DonatePage() {
   return (
@@ -50,33 +32,25 @@ export default function DonatePage() {
             Give a rescued dog a second chance
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-white/90">
-            Choose PayPal or HopeFund to complete your donation. This website
-            does not collect card numbers.
+            Complete your donation on HopeFund. This website does not collect
+            card numbers.
           </p>
         </div>
 
         <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
-          <h2 className="text-center font-heading text-3xl font-bold tracking-tight text-white">
-            Choose how to donate
-          </h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {options.map((option) => (
-              <article
-                key={option.id}
-                className="flex flex-col rounded-xl border border-white/80 bg-white/90 p-8 shadow-[0_8px_24px_rgba(48,48,48,0.18)] backdrop-blur-[16px]"
-              >
-                <h3 className="font-heading text-2xl font-bold text-charcoal">
-                  {option.title}
-                </h3>
-                <p className="mt-3 flex-1 leading-7 text-muted">{option.summary}</p>
-                <div className="mt-6">
-                  <Button href={option.href} size="lg" className="w-full">
-                    {option.label}
-                  </Button>
-                </div>
-              </article>
-            ))}
-          </div>
+          <article className="mx-auto flex max-w-xl flex-col rounded-xl border border-white/80 bg-white/90 p-8 shadow-[0_8px_24px_rgba(48,48,48,0.18)] backdrop-blur-[16px]">
+            <h2 className="font-heading text-2xl font-bold text-charcoal">
+              Donate with HopeFund
+            </h2>
+            <p className="mt-3 leading-7 text-muted">
+              Complete your donation on HopeFund.
+            </p>
+            <div className="mt-6">
+              <Button href={site.hopefundUrl} size="lg" className="w-full">
+                Donate with HopeFund
+              </Button>
+            </div>
+          </article>
         </div>
 
         <div className="mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-20">
