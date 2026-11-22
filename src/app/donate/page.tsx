@@ -7,7 +7,7 @@ import { donationCategories, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Give a rescued dog a second chance",
   description:
-    "Support Leona’s Brave Haven by donating through HopeFund. Donations help provide food, shelter, emergency medical care, and rescue transport.",
+    "Support Leona’s Brave Haven by donating through Change Life Fund. Donations help provide food, shelter, emergency medical care, and rescue transport.",
 };
 
 export default function DonatePage() {
@@ -32,7 +32,7 @@ export default function DonatePage() {
             Give a rescued dog a second chance
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-white/90">
-            Complete your donation on HopeFund. This website does not collect
+            Complete your donation on Change Life Fund. This website does not collect
             card numbers.
           </p>
         </div>
@@ -40,14 +40,14 @@ export default function DonatePage() {
         <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
           <article className="mx-auto flex max-w-xl flex-col rounded-xl border border-white/80 bg-white/90 p-8 shadow-[0_8px_24px_rgba(48,48,48,0.18)] backdrop-blur-[16px]">
             <h2 className="font-heading text-2xl font-bold text-charcoal">
-              Donate with HopeFund
+              Donate with Change Life Fund
             </h2>
             <p className="mt-3 leading-7 text-muted">
-              Complete your donation on HopeFund.
+              Complete your donation on Change Life Fund.
             </p>
             <div className="mt-6">
               <Button href={site.hopefundUrl} size="lg" className="w-full">
-                Donate with HopeFund
+                Donate with Change Life Fund
               </Button>
             </div>
           </article>

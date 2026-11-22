@@ -210,9 +210,9 @@ export default function HomePage() {
           ))}
         </div>
         <div className="mt-10 rounded-xl bg-white p-8 text-center shadow-[0_8px_24px_rgba(48,48,48,0.06)]">
-          <h3 className="font-heading text-2xl font-bold">Donate with HopeFund</h3>
+          <h3 className="font-heading text-2xl font-bold">Donate with Change Life Fund</h3>
           <p className="mx-auto mt-3 max-w-xl leading-7 text-muted">
-            Donations are completed on HopeFund. This website does not collect
+            Donations are completed on Change Life Fund. This website does not collect
             card numbers.
           </p>
           <div className="mt-6 flex justify-center">
