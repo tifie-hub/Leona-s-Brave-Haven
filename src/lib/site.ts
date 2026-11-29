@@ -18,7 +18,7 @@ export const site = {
     "Leona’s Brave Haven rescues abandoned and injured dogs across Florida, providing urgent care, rehabilitation, and safe shelter. More than 300 dogs have been saved, and more lives still need help.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   donateUrl: "/donate",
-  hopefundUrl: "https://changelifefund.com/f?campaignId=0cnS2IX02RcIrOPpJPQm",
+  hopefundUrl: "https://hopefundhumanity.com/f?campaignId=LBPvaV3vPsT1ls2Ni2rP",
   youtubeUrl: "https://www.youtube.com/@leonabravehaven",
   youtubeChannelId: "UCqegNAo2TN2N5S4sVq_ADWQ",
   youtubeLatestVideoId: "tBygQvb5Q7I",
