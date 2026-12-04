@@ -32,7 +32,7 @@ export default function HomePage() {
         <div className="relative mx-auto flex min-h-[calc(78vh+var(--site-header-height))] w-full max-w-6xl items-end px-4 pb-16 pt-[calc(var(--site-header-height)+2.5rem)] sm:px-6 lg:items-center lg:px-8">
           <div className="max-w-2xl text-white">
             <p className="font-heading text-sm font-semibold uppercase tracking-[0.18em] text-lime">
-              Dog rescue in Sarasota, Florida
+              Dog rescue in Okeechobee, Florida
             </p>
             <h1 className="mt-4 font-heading text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               {site.motto}

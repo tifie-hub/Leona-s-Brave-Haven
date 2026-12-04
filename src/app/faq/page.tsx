@@ -5,13 +5,13 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Answers about adopting, donating, and contacting Leona’s Brave Haven, a dog rescue in Sarasota, Florida.",
+    "Answers about adopting, donating, and contacting Leona’s Brave Haven, a dog rescue in Okeechobee, Florida.",
 };
 
 const faqs = [
   {
     q: "Where is Leona’s Brave Haven?",
-    a: "The listed address is 14500 Myakka Road, Sarasota, FL 34240, USA. Please email before visiting so the team can confirm whether the location is open to the public that day.",
+    a: `The listed address is ${site.location.street}, ${site.location.city}, ${site.location.state} ${site.location.zip}, ${site.location.country}. Please email before visiting so the team can confirm whether the location is open to the public that day.`,
   },
   {
     q: "How can I adopt a rescued dog in Florida?",

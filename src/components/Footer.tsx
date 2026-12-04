@@ -130,7 +130,7 @@ export function Footer() {
           <p>
             © 2026 {site.name}. All rights reserved.
           </p>
-          <p>Dog rescue in Sarasota, Florida.</p>
+          <p>Dog rescue in Okeechobee, Florida.</p>
         </div>
       </div>
     </footer>

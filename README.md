@@ -1,6 +1,6 @@
 # Leona’s Brave Haven
 
-Production-ready website for Leona’s Brave Haven, a dog rescue in Sarasota, Florida.
+Production-ready website for Leona’s Brave Haven, a dog rescue in Okeechobee, Florida.
 
 Motto: **Saving lives. Giving hope. Changing Tomorrow.**
 

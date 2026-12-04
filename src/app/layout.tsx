@@ -14,12 +14,12 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Leona’s Brave Haven | Dog Rescue in Sarasota, Florida",
+    default: "Leona’s Brave Haven | Dog Rescue in Okeechobee, Florida",
     template: "%s | Leona’s Brave Haven",
   },
   description: site.description,
   keywords: [
-    "dog rescue in Sarasota, Florida",
+    "dog rescue in Okeechobee, Florida",
     "Florida dog rescue",
     "adopt a rescued dog in Florida",
     "emergency dog rescue",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
   },
   openGraph: {
-    title: "Leona’s Brave Haven | Dog Rescue in Sarasota, Florida",
+    title: "Leona’s Brave Haven | Dog Rescue in Okeechobee, Florida",
     description: site.description,
     type: "website",
     locale: "en_US",

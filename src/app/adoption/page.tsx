@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Adoption",
   description:
-    "Adopt a rescued dog through Leona’s Brave Haven in Sarasota, Florida. Meet dogs looking for homes and start an adoption inquiry.",
+    "Adopt a rescued dog through Leona’s Brave Haven in Okeechobee, Florida. Meet dogs looking for homes and start an adoption inquiry.",
 };
 
 const steps = [

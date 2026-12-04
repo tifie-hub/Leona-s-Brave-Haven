@@ -1,13 +1,13 @@
 export const site = {
   name: "Leona’s Brave Haven",
-  founder: "Linda Jenkins",
+  founder: "Jennifer Hood",
   motto: "Saving lives. Giving hope. Changing Tomorrow.",
   email: "info@leonasbravehaven.org",
   location: {
-    street: "14500 Myakka Road",
-    city: "Sarasota",
+    street: "NW 354th Dr",
+    city: "Okeechobee",
     state: "FL",
-    zip: "34240",
+    zip: "34972",
     country: "USA",
     region: "Florida, USA",
   },

@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Our Story",
   description:
-    "Learn how Leona’s Brave Haven, founded by Linda Jenkins, rescues abandoned and injured dogs across Florida.",
+    "Learn how Leona’s Brave Haven, founded by Jennifer Hood, rescues abandoned and injured dogs across Florida.",
 };
 
 export default function OurStoryPage() {
@@ -76,9 +76,9 @@ export default function OurStoryPage() {
           <p className="font-heading text-sm font-semibold uppercase tracking-[0.16em] text-muted">
             Founder
           </p>
-          <h2 className="mt-3 font-heading text-3xl font-bold">Linda Jenkins</h2>
+          <h2 className="mt-3 font-heading text-3xl font-bold">{site.founder}</h2>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-charcoal">
-            Leona’s Brave Haven was founded by Linda Jenkins. Additional
+            Leona’s Brave Haven was founded by {site.founder}. Additional
             personal history, professional credentials, registration details,
             and a founding date will be published only when the organization
             provides them.
